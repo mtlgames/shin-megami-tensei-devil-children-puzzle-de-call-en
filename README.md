@@ -6,6 +6,15 @@ This repository contains the translation and tools for building a patch. It cont
 Download the patch ZIP from [Releases](../../releases/latest). Apply its BPS patch to your own
 clean Japanese dump, following the included README, then cold-boot the patched game. Do not load old savestates.
 
+## Screenshots
+
+<p>
+  <img src="docs/screenshots/01-dialogue.png" alt="Dialogue" width="49%">
+  <img src="docs/screenshots/02-menu.png" alt="Menu" width="49%">
+  <img src="docs/screenshots/03-puzzle.png" alt="Puzzle" width="49%">
+  <img src="docs/screenshots/04-title.png" alt="Title" width="49%">
+</p>
+
 | Part | Status |
 |---|---|
 | Story, both routes and endings | English |
