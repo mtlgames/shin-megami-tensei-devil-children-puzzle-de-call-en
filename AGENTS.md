@@ -10,7 +10,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Warp:     `python -X utf8 $SKILL/scripts/emu.py build/pdc_en.gba --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='<name>'" --frames 900 --sheet` (scenes: `tools/debug/scenes.txt`; never ask the user to play to a scene)
 - Warp all: `python -X utf8 tools/debug/warp_all.py [--only REGEX] [--ppu]` (every scene from cold boot -> shot + `work/states/<scene>.mss`; flow + RAM notes: `docs/re/debug.md`)
 - Release:  `python -X utf8 tools/release.py` (patch + verify; never publish without the user)
-- Clean:    `python -X utf8 tools/clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
+- Clean:    `python -X utf8 "$(python tools/skill.py)/scripts/clean.py"` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
 
 ## Paths
 - Original ROM: `rom/Shin Megami Tensei Devil Children - Puzzle de Call! (Japan).gba` (gitignored; SHA-1 in `rom.sha1`, checked by `tools/check_rom.py`). Emulator: MesenCE 2.2.1 in `tools/mesen/` (https://github.com/nesdev-org/MesenCE/releases/download/2.2.1/Mesen_2.2.1_Windows.zip; gitignored; needs `Firmware/gba_bios.bin` from `fetch_emu.py gba-bios`; settings copy in `tools/emu-config/`). Savestates: `work/states/`.
